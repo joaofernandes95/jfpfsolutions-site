@@ -14,6 +14,8 @@ jfpfsolutions-site/
 ├── cuco/index.html          Cuco app page (also the App Store support and marketing URL)
 ├── cuco/press/index.html    Cuco press kit (fact sheet, descriptions, videos, screenshots; ZIP in assets/cuco/press/)
 ├── cuco/privacy/index.html  Cuco privacy policy
+├── malta/index.html         Malta app page (also the App Store support and marketing URL)
+├── malta/privacy/index.html Malta privacy policy
 ├── privacy/index.html       Indigo IPTV + website privacy policy
 ├── css/styles.css           Styling (dark, green accent, monospace labels; system fonts only)
 ├── js/main.js               Language toggle, mobile nav, Apps menu, contact form
@@ -22,7 +24,8 @@ jfpfsolutions-site/
 
 ## URLs: don't move these
 The App Store / Google Play listings point at these addresses, so the folders must keep their names:
-`/`, `/casa-3d/`, `/privacy/`, `/indigo-iptv/`, `/luar/`, `/luar/privacy/`, `/cuco/`, `/cuco/privacy/`.
+`/`, `/casa-3d/`, `/privacy/`, `/indigo-iptv/`, `/luar/`, `/luar/privacy/`, `/cuco/`, `/cuco/privacy/`, `/malta/`,
+`/malta/privacy/`.
 
 ## Language links
 Every page follows the visitor's choice, then their browser's language. A link can choose it:

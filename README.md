@@ -14,7 +14,7 @@ jfpfsolutions-site/
 ├── cuco/index.html          Cuco app page (also the App Store support and marketing URL)
 ├── cuco/press/index.html    Cuco press kit (fact sheet, descriptions, videos, screenshots; ZIP in assets/cuco/press/)
 ├── cuco/privacy/index.html  Cuco privacy policy
-├── malta/index.html         Malta app page (also the App Store support and marketing URL)
+├── malta/index.html         Malta app page (also the App Store and Google Play support and marketing URL)
 ├── malta/privacy/index.html Malta privacy policy
 ├── privacy/index.html       Indigo IPTV + website privacy policy
 ├── css/styles.css           Styling (dark, green accent, monospace labels; system fonts only)
@@ -44,6 +44,17 @@ that plan, in the evening, with every light on.
   `?pt=129713892&ct=<campaign>&mt=8`. `ct=website` on `cuco/index.html`, `ct=website-home` on the Cuco card in
   `index.html`, `ct=press-page` on `cuco/press/index.html`. On 18 December, drop the "iPhone and iPad from
   18 December" lines on the Cuco page and the home card, and the date in the press page's fact sheet.
+- Malta (iPhone since 1 December 2026, Android since 30 November 2026):
+  - App Store: https://apps.apple.com/app/apple-store/id6841161405, with the same campaign tokens as Cuco
+    (`?pt=129713892&ct=<campaign>&mt=8`).
+  - Google Play: https://play.google.com/store/apps/details?id=com.jfpfsolutions.partygames, with
+    `&utm_source=website&utm_campaign=<campaign>` so Play Console › Store listing acquisition shows which page
+    sent each visitor.
+  - `website` is used on `malta/index.html` (hero badges and footer), and `website-home` on the Malta card in `index.html`.
+- Indigo IPTV (live on Google Play, checked 3 December 2026; App Store still to come): https://play.google.com/store/apps/details?id=com.indigo.iptv,
+  with the same `utm_` tags (`website` on `indigo-iptv/index.html`, which also has the hero badge and footer,
+  and `website-home` on the home card). The App Store badge on the Indigo page is still a "Coming soon" label.
+  The Indigo App Store record is id6829081468.
 
 ## Adding an app
 The header has a single **Apps** menu, so it stays the same size however many apps there are.
